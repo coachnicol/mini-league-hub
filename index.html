@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mini League Hub — Fantasy mini-league insights</title>
+<meta name="description" content="Mini League Hub shows player ownership, differentials and captain picks across your fantasy football mini-league.">
+<style>
+  :root {
+    --bg: #0f0720;
+    --card: #1a0b2e;
+    --text: #f5f3ff;
+    --muted: #c4b5d8;
+    --accent: #a78bfa;
+    --primary: #7c3aed;
+    --border: #3b2557;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 64px 24px 80px; }
+  .mark {
+    display: inline-block;
+    font-size: 44px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    color: var(--accent);
+    margin-bottom: 20px;
+  }
+  h1 { font-size: 38px; line-height: 1.15; margin: 0 0 14px; }
+  .tagline { font-size: 19px; color: var(--muted); margin: 0 0 44px; max-width: 34em; }
+  h2 { font-size: 20px; margin: 44px 0 14px; }
+  p, li { font-size: 16px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .grid li {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+  }
+  .grid strong { display: block; margin-bottom: 4px; }
+  .grid span { color: var(--muted); font-size: 15px; }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 14px;
+  }
+  .disclaimer { color: var(--muted); font-size: 14px; margin-top: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="mark">F/P</div>
+  <h1>Mini League Hub</h1>
+  <p class="tagline">See who owns what across your fantasy football mini-league — ownership, differentials and
+  captain picks, all in one place.</p>
+
+  <h2>What it does</h2>
+  <ul class="grid">
+    <li><strong>League table</strong><span>Live standings with gameweek and total points.</span></li>
+    <li><strong>Ownership</strong><span>Which players your rivals actually own, and how many of them.</span></li>
+    <li><strong>Differentials</strong><span>The players that set your team apart from the pack.</span></li>
+    <li><strong>Captains</strong><span>Every manager's captain and vice captain for the gameweek.</span></li>
+    <li><strong>My team vs league</strong><span>Your squad measured against everyone else's.</span></li>
+  </ul>
+
+  <h2>Privacy</h2>
+  <p>No accounts, no adverts, no tracking and no servers. The app stores your team ID and chosen league on your own
+  device and nothing else. Read the <a href="privacy.html">privacy policy</a>.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:kings97122@gmail.com">kings97122@gmail.com</a></p>
+
+  <footer>
+    <a href="privacy.html">Privacy policy</a>
+    <p class="disclaimer">Mini League Hub is an independent app and is not affiliated with, endorsed by or associated
+    with the Premier League, Fantasy Premier League or any of their affiliates. All trade marks, logos and
+    intellectual property relating to the Premier League and Fantasy Premier League remain the property of their
+    respective owners.</p>
+  </footer>
+
+</div>
+</body>
+</html>
